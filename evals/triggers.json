@@ -1,0 +1,10 @@
+{
+  "skill": "daily-ai-paper-push",
+  "test_cases": [
+    {"input": "生成昨天的 AI 论文日报", "should_trigger": true},
+    {"input": "T-1 大模型论文精选", "should_trigger": true},
+    {"input": "用 papers.cool 和 HF Daily Papers 筛一下昨天的论文", "should_trigger": true},
+    {"input": "帮我写个周报", "should_trigger": false},
+    {"input": "视频生成模型有哪些新工作", "should_trigger": false}
+  ]
+}

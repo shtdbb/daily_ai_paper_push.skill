@@ -1,0 +1,33 @@
+{
+  "skill": "daily-ai-paper-push",
+  "test_cases": [
+    {
+      "name": "collect_and_summarize_yesterday",
+      "input": "帮我生成昨天的 AI 大模型论文日报",
+      "assertions": [
+        "runs collect_candidates.py for T-1",
+        "filters using quality-rubric.md",
+        "writes Markdown following output-template.md",
+        "renders HTML with render_digest_html.py",
+        "does not attempt any messaging platform push"
+      ]
+    },
+    {
+      "name": "specific_date",
+      "input": "收集 2026-12-19 的高质量 AI 论文并整理成文件",
+      "assertions": [
+        "uses --date 2026-12-19",
+        "produces Markdown and HTML files",
+        "excludes benchmark/video/embodied work"
+      ]
+    },
+    {
+      "name": "iterate_rubric",
+      "input": "昨天选的那篇效果不好，更新筛选标准",
+      "assertions": [
+        "updates quality-rubric.md with the failure mode",
+        "does not only fix the single report"
+      ]
+    }
+  ]
+}

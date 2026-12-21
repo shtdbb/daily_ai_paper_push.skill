@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daily AI Paper Push"
+  short_description: "Curated T-1 AI papers, reports, social topics, and WeChat articles"
+  default_prompt: "Use $daily-ai-paper-push to collect and summarize yesterday’s high-quality AI, multimodal, AIGC, and large-model papers, technical work, high-signal X/Reddit topics, and WeChat official-account articles, including author/institution and venue/status background where discoverable, while excluding benchmark-centered work, video-generation work, and embodied/robotics work."
